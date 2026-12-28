@@ -1,0 +1,8 @@
+numpy==2.2.6
+opencv-contrib-python==4.12.0.88
+pillow==12.3.0
+scikit-image==0.25.2
+spandrel==0.4.2
+torch==2.5.1
+torchvision==0.20.1
+tqdm==4.67.1
